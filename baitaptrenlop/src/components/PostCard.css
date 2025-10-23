@@ -1,0 +1,87 @@
+.postcard {
+  border: 1px solid #ffd7b3;
+  border-radius: 18px;
+  box-shadow: 0 4px 16px rgba(255, 123, 0, 0.08);
+  padding: 22px;
+  background: #fff7f0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  transition: box-shadow 0.2s, transform 0.2s;
+  margin-bottom: 12px;
+  width: 100%;
+  max-width: 340px;
+}
+
+.postcard:hover {
+  box-shadow: 0 8px 32px rgba(255, 123, 0, 0.18);
+  transform: translateY(-4px) scale(1.02);
+}
+
+.postcard-img {
+  border-radius: 12px;
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  margin-bottom: 10px;
+  box-shadow: 0 2px 8px rgba(255, 123, 0, 0.2);
+}
+
+.postcard-title {
+  font-size: 1.18rem;
+  font-weight: bold;
+  color: #ff7b00;
+  margin: 0;
+  text-align: left;
+}
+
+.postcard-meta {
+  font-size: 1rem;
+  color: #cc6200;
+  margin-bottom: 4px;
+  text-align: left;
+}
+
+.postcard-desc {
+  color: #6b3e00;
+  font-size: 1rem;
+  text-align: left;
+}
+
+.postcard-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: auto;
+  padding-top: 10px;
+}
+
+.postcard-btn {
+  background: none;
+  border: none;
+  font-weight: 500;
+  cursor: pointer;
+  padding: 6px 16px;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: background 0.2s, color 0.2s;
+}
+
+.postcard-btn.read {
+  color: #cc6200;
+  background: #fff1e0;
+}
+
+.postcard-btn.read:hover {
+  background: #ffd7b3;
+  color: #a65300;
+}
+
+.postcard-btn.delete {
+  color: #a65300;
+  background: #fff1e0;
+}
+
+.postcard-btn.delete:hover {
+  background: #ffb366;
+  color: #fff;
+}
